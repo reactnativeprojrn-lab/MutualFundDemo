@@ -1,0 +1,159 @@
+{
+  "AMCs_and_MutualFunds": [
+    {
+      "amc_id": "AMC001",
+      "amc_name": "HDFC Mutual Fund",
+      "mutual_funds": [
+        {
+          "mf_id": "MF00101",
+          "mf_name": "HDFC Liquid Fund",
+          "scheme_type": "Debt"
+        },
+        {
+          "mf_id": "MF00102",
+          "mf_name": "HDFC Flexi Cap Fund",
+          "scheme_type": "Equity"
+        },
+        {
+          "mf_id": "MF00103",
+          "mf_name": "HDFC Hybrid Equity Fund",
+          "scheme_type": "Hybrid"
+        },
+        {
+          "mf_id": "MF00104",
+          "mf_name": "HDFC Small Cap Fund",
+          "scheme_type": "Equity"
+        },
+        {
+          "mf_id": "MF00105",
+          "mf_name": "HDFC Gold Fund",
+          "scheme_type": "Commodity"
+        }
+      ]
+    },
+    {
+      "amc_id": "AMC002",
+      "amc_name": "SBI Mutual Fund",
+      "mutual_funds": [
+        {
+          "mf_id": "MF00201",
+          "mf_name": "SBI BlueChip Fund",
+          "scheme_type": "Equity"
+        },
+        {
+          "mf_id": "MF00202",
+          "mf_name": "SBI Magnum Gilt Fund",
+          "scheme_type": "Debt"
+        },
+        {
+          "mf_id": "MF00203",
+          "mf_name": "SBI Equity Hybrid Fund",
+          "scheme_type": "Hybrid"
+        },
+        {
+          "mf_id": "MF00204",
+          "mf_name": "SBI Nifty Index Fund",
+          "scheme_type": "Passive"
+        },
+        {
+          "mf_id": "MF00205",
+          "mf_name": "SBI Contra Fund",
+          "scheme_type": "Equity"
+        }
+      ]
+    },
+    {
+      "amc_id": "AMC003",
+      "amc_name": "ICICI Prudential Mutual Fund",
+      "mutual_funds": [
+        {
+          "mf_id": "MF00301",
+          "mf_name": "ICICI Pru Balanced Advantage Fund",
+          "scheme_type": "Hybrid"
+        },
+        {
+          "mf_id": "MF00302",
+          "mf_name": "ICICI Pru Technology Fund",
+          "scheme_type": "Sectoral"
+        },
+        {
+          "mf_id": "MF00303",
+          "mf_name": "ICICI Pru US Bluechip Equity Fund",
+          "scheme_type": "International"
+        },
+        {
+          "mf_id": "MF00304",
+          "mf_name": "ICICI Pru Long Term Equity Fund (Tax Saving)",
+          "scheme_type": "ELSS"
+        },
+        {
+          "mf_id": "MF00305",
+          "mf_name": "ICICI Pru Corporate Bond Fund",
+          "scheme_type": "Debt"
+        }
+      ]
+    },
+    {
+      "amc_id": "AMC004",
+      "amc_name": "Kotak Mutual Fund",
+      "mutual_funds": [
+        {
+          "mf_id": "MF00401",
+          "mf_name": "Kotak Emerging Equity Fund",
+          "scheme_type": "Equity"
+        },
+        {
+          "mf_id": "MF00402",
+          "mf_name": "Kotak Overnight Fund",
+          "scheme_type": "Debt"
+        },
+        {
+          "mf_id": "MF00403",
+          "mf_name": "Kotak Equity Arbitrage Fund",
+          "scheme_type": "Arbitrage"
+        },
+        {
+          "mf_id": "MF00404",
+          "mf_name": "Kotak Multi-Asset Allocator Fund",
+          "scheme_type": "Multi-Asset"
+        },
+        {
+          "mf_id": "MF00405",
+          "mf_name": "Kotak Banking & PSU Debt Fund",
+          "scheme_type": "Debt"
+        }
+      ]
+    },
+    {
+      "amc_id": "AMC005",
+      "amc_name": "Nippon India Mutual Fund",
+      "mutual_funds": [
+        {
+          "mf_id": "MF00501",
+          "mf_name": "Nippon India Small Cap Fund",
+          "scheme_type": "Equity"
+        },
+        {
+          "mf_id": "MF00502",
+          "mf_name": "Nippon India Pharma Fund",
+          "scheme_type": "Sectoral"
+        },
+        {
+          "mf_id": "MF00503",
+          "mf_name": "Nippon India Retirement Fund",
+          "scheme_type": "Solution Oriented"
+        },
+        {
+          "mf_id": "MF00504",
+          "mf_name": "Nippon India Equity Savings Fund",
+          "scheme_type": "Hybrid"
+        },
+        {
+          "mf_id": "MF00505",
+          "mf_name": "Nippon India Money Market Fund",
+          "scheme_type": "Debt"
+        }
+      ]
+    }
+  ]
+}
